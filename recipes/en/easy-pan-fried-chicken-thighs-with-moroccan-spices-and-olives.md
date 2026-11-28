@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Easy Pan-Fried Chicken Thighs with Moroccan Spices and Olives
 description: Tender, juicy chicken thighs infused with warm Moroccan spices and briny olives.
 image: https://images.unsplash.com/photo-1694579740719-0e601c5d2437?w=1200&q=80

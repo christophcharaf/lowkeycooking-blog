@@ -1025,6 +1025,15 @@
       "meal_type": "dinner",
       "protein": "mahi mahi",
       "published_at": "2026-11-27"
+    },
+    {
+      "slug": "pan-fried-chicken-thighs-moroccan-spices-olives",
+      "name": "Easy Pan-Fried Chicken Thighs with Moroccan Spices and Olives",
+      "status": "published",
+      "cuisine": "African-inspired",
+      "meal_type": "dinner",
+      "protein": "chicken",
+      "published_at": "2026-11-28"
     }
   ]
 }

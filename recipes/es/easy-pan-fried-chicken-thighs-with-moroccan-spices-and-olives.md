@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Muslos de Pollo Fritos a la Sartén con Especias Marroquíes y Aceitunas
 description: Muslos de pollo jugosos y llenos de sabor con especias marroquíes, perfectos para una cena rápida.
 image: https://images.unsplash.com/photo-1694579740719-0e601c5d2437?w=1200&q=80
