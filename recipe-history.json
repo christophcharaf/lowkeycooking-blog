@@ -1034,6 +1034,15 @@
       "meal_type": "dinner",
       "protein": "chicken",
       "published_at": "2026-11-28"
+    },
+    {
+      "slug": "speedy-vegetarian-coconut-curry-with-fall-squash",
+      "name": "Speedy Vegetarian Coconut Curry with Fall Squash",
+      "status": "published",
+      "cuisine": "Thai-inspired",
+      "meal_type": "dinner",
+      "protein": "vegetarian",
+      "published_at": "2026-11-29"
     }
   ]
 }
