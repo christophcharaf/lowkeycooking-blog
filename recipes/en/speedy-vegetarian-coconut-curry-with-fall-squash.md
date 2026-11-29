@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Speedy Vegetarian Coconut Curry with Fall Squash
 description: A quick, vibrant, and comforting curry bursting with fall flavors and creamy coconut milk.
 image: https://images.unsplash.com/photo-1618449840665-9ed506d73a34?w=1200&q=80

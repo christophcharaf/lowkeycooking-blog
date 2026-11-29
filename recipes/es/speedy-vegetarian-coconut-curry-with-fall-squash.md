@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Curry Vegetariano Rápido de Coco con Calabaza de Otoño
 description: Un curry cremoso y reconfortante con calabaza tierna y especias aromáticas, listo en minutos.
 image: https://images.unsplash.com/photo-1618449840665-9ed506d73a34?w=1200&q=80
