@@ -1,16 +1,16 @@
 ---
-title: Hash Rápido de Cordero y Boniato Especiado
-description: Un delicioso y reconfortante hash de cordero y boniato, perfecto para cualquier comida.
-image: https://images.unsplash.com/photo-1596723419840-c7767821fc11?w=1200&q=80
+title: Hash Rápido de Cordero Especiado y Batata
+description: Un plato reconfortante y lleno de sabor, perfecto para una comida rápida entre semana.
+image: https://images.unsplash.com/photo-1636407715708-a097fdcef57a?w=1200&q=80
 category: dinner
 prep_time: 15 min
-cook_time: 25 min
+cook_time: 30 min
 servings: 4
 utensils:
   - name: Sartén grande
     url: https://www.amazon.com/s?k=large+skillet&tag=lowkeycooking-20
-  - name: Cuchillo de chef
-    url: https://www.amazon.com/s?k=chef+knife&tag=lowkeycooking-20
+  - name: Cuchillo afilado
+    url: https://www.amazon.com/s?k=sharp+knife&tag=lowkeycooking-20
   - name: Tabla de cortar
     url: https://www.amazon.com/s?k=cutting+board&tag=lowkeycooking-20
   - name: Pelador de verduras
@@ -21,33 +21,34 @@ nutrition:
   calories: 450
   protein: 25g
   carbs: 40g
-  fat: 18g
-  fiber: 7g
+  fat: 20g
+  fiber: 8g
   sugar: 15g
-  sodium: 520mg
+  sodium: 500mg
 ---
 
-Me encanta encontrar recetas que sean rápidas de preparar pero que a la vez me hagan sentir que he cocinado algo especial. Este hash de cordero y boniato especiado es una de esas joyas. Es perfecto para una cena entre semana porque se cocina en menos de 30 minutos, pero los sabores son tan ricos y reconfortantes que parece un plato de fin de semana. Además, el boniato y el cordero combinan de maravilla con las especias.
+Me encanta esta receta porque es la solución perfecta cuando tengo poco tiempo pero quiero algo sustancioso y lleno de sabor. El cordero se cocina rápidamente y las especias le dan un toque exótico que me transporta. Además, el dulzor de la batata equilibra todo a la perfección, creando un plato reconfortante que nunca falla.
 
 ## Ingredientes
 
 - 400g de carne de cordero picada
-- 2 boniatos medianos, pelados y cortados en cubos de 1.5 cm
+- 2 batatas medianas, peladas y cortadas en cubos de 1.5 cm
 - 1 cebolla roja mediana, picada
 - 2 dientes de ajo, picados finamente
 - 1 cucharadita de comino molido
-- 1 cucharadita de pimentón dulce
+- 1 cucharadita de pimentón ahumado
 - 1/2 cucharadita de canela molida
 - 1/4 cucharadita de cayena (opcional)
 - 2 cucharadas de aceite de oliva
 - Sal y pimienta negra recién molida al gusto
-- Perejil fresco picado, para decorar
+- Perejil fresco picado para decorar (opcional)
 
 ## Instrucciones
 
-1. Calienta el aceite de oliva en una sartén grande a fuego medio-alto. Añade los cubos de boniato y cocina, removiendo ocasionalmente, hasta que estén tiernos y ligeramente dorados, unos 8-10 minutos. Retira los boniatos de la sartén y resérvalos.
-2. En la misma sartén, añade la carne de cordero picada. Cocina, deshaciendo la carne con una espátula, hasta que esté dorada. Escurre el exceso de grasa si es necesario.
-3. Añade la cebolla roja picada a la sartén con el cordero y cocina hasta que esté blanda, unos 3-4 minutos.
-4. Incorpora el ajo picado, el comino, el pimentón, la canela y la cayena (si la usas). Cocina por 1 minuto más, removiendo constantemente, hasta que las especias estén fragantes.
-5. Vuelve a añadir los boniatos cocidos a la sartén. Mezcla todo bien y sazona con sal y pimienta al gusto. Cocina por 2-3 minutos más para que los sabores se integren.
-6. Sirve el hash caliente, decorado con perejil fresco picado.
+1. Calienta el aceite de oliva en una sartén grande a fuego medio-alto. Añade la cebolla roja y cocina hasta que esté tierna, unos 5 minutos.
+2. Agrega el ajo picado y cocina por 1 minuto más hasta que esté fragante.
+3. Incorpora la carne de cordero picada a la sartén. Sazona con sal y pimienta. Cocina, desmenuzando la carne con una espátula, hasta que esté dorada y bien cocida, unos 7-10 minutos. Escurre el exceso de grasa si es necesario.
+4. Añade los cubos de batata a la sartén con el cordero. Espolvorea el comino, pimentón ahumado, canela y cayena (si la usas). Mezcla todo bien para cubrir el cordero y las batatas con las especias.
+5. Baja el fuego a medio-bajo, tapa la sartén y cocina durante 15-20 minutos, o hasta que las batatas estén tiernas y bien cocidas. Remueve ocasionalmente para evitar que se pegue.
+6. Prueba y ajusta la sal y la pimienta si es necesario.
+7. Sirve caliente, decorado con perejil fresco picado si lo deseas.
