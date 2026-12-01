@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Hash Rápido de Cordero Especiado y Batata
 description: Un plato reconfortante y lleno de sabor, perfecto para una comida rápida entre semana.
 image: https://images.unsplash.com/photo-1636407715708-a097fdcef57a?w=1200&q=80
