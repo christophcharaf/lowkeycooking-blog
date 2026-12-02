@@ -1,53 +1,53 @@
 ---
 title: Sopa Rápida de Camarones y Maíz
-description: Una sopa cremosa y reconfortante, perfecta para una cena rápida entre semana.
+description: Una reconfortante sopa cremosa con camarones jugosos y maíz dulce, lista en minutos.
 image: https://images.unsplash.com/photo-1607887908631-4672d100ee01?w=1200&q=80
 category: lunch
-prep_time: 15 min
-cook_time: 25 min
+prep_time: 10 min
+cook_time: 20 min
 servings: 4
 utensils:
-  - name: Cacerola grande
+  - name: Olla grande
     url: https://www.amazon.com/s?k=large+pot&tag=lowkeycooking-20
   - name: Cuchillo de chef
     url: https://www.amazon.com/s?k=chef+knife&tag=lowkeycooking-20
   - name: Tabla de cortar
     url: https://www.amazon.com/s?k=cutting+board&tag=lowkeycooking-20
-  - name: Cuchara de madera
-    url: https://www.amazon.com/s?k=wooden+spoon&tag=lowkeycooking-20
+  - name: Cuchara ranurada
+    url: https://www.amazon.com/s?k=slotted+spoon&tag=lowkeycooking-20
   - name: Batidor de mano
     url: https://www.amazon.com/s?k=hand+whisk&tag=lowkeycooking-20
 nutrition:
   calories: 350
   protein: 25g
   carbs: 30g
-  fat: 12g
+  fat: 15g
   fiber: 4g
-  sugar: 7g
+  sugar: 8g
   sodium: 600mg
 ---
 
-Me encanta tener una sopa deliciosa y reconfortante lista en poco tiempo, y esta sopa de camarones y maíz es mi salvación para esas noches ocupadas. Es sorprendentemente fácil de preparar y los sabores son simplemente fantásticos. ¡Prepárate para una comida que te hará sentir bien!
+Me encanta tener una receta a mano que sea rápida, fácil y súper satisfactoria, y esta sopa de camarones y maíz es exactamente eso. Es perfecta para esos días en los que quiero algo caliente y reconfortante sin pasar horas en la cocina. La combinación del camarón tierno con el dulzor del maíz en una base cremosa es simplemente deliciosa.
 
 ## Ingredientes
 
-- 1 cucharada de aceite de oliva
-- 1 cebolla mediana, picada
+- 2 cucharadas de mantequilla sin sal
+- 1 cebolla amarilla mediana, picada
 - 2 dientes de ajo, picados
-- 4 tazas de caldo de pollo o vegetal
-- 2 tazas de leche (entera o semidesnatada)
-- 1.5 tazas de granos de maíz (frescos, congelados o de lata)
-- 1 libra de camarones, pelados y desvenados
-- 1/2 cucharadita de tomillo seco
+- 4 tazas de caldo de pollo bajo en sodio
+- 2 tazas de leche entera
+- 1 lata (15 onzas) de granos de maíz, escurridos (o 2 tazas de maíz congelado)
+- 1 libra de camarones medianos, pelados y desvenados
+- 1/4 taza de harina para todo uso
 - Sal y pimienta negra recién molida al gusto
-- Opcional: perejil fresco picado para decorar
+- Perejil fresco picado, para decorar (opcional)
 
 ## Instrucciones
 
-1. Calienta el aceite de oliva en una cacerola grande a fuego medio. Añade la cebolla picada y cocina hasta que esté transparente, unos 5 minutos.
-2. Agrega el ajo picado y cocina por 1 minuto más hasta que esté fragante.
-3. Vierte el caldo de pollo y la leche en la cacerola. Lleva a ebullición suave.
-4. Incorpora los granos de maíz y el tomillo. Reduce el fuego y cocina a fuego lento durante 10 minutos, permitiendo que los sabores se mezclen.
-5. Añade los camarones a la sopa. Cocina hasta que los camarones estén rosados y opacos, aproximadamente de 3 a 5 minutos, dependiendo de su tamaño. No los cocines en exceso.
-6. Sazona la sopa con sal y pimienta al gusto.
-7. Sirve la sopa caliente, decorada con perejil fresco si lo deseas.
+1. Derrite la mantequilla en una olla grande a fuego medio. Agrega la cebolla picada y cocina hasta que esté transparente, aproximadamente 5-7 minutos. Añade el ajo y cocina por 1 minuto más hasta que esté fragante.
+2. Espolvorea la harina sobre las cebollas y el ajo, revolviendo constantemente para formar una pasta (roux). Cocina por 1 minuto.
+3. Gradualmente, vierte el caldo de pollo y la leche, batiendo continuamente para evitar grumos. Lleva la mezcla a ebullición suave, luego reduce el fuego a bajo y cocina a fuego lento, revolviendo ocasionalmente, hasta que la sopa espese ligeramente, unos 5 minutos.
+4. Agrega el maíz escurrido a la olla. Sazona con sal y pimienta al gusto.
+5. Incorpora los camarones pelados y desvenados a la sopa. Cocina a fuego lento hasta que los camarones estén rosados y opacos, aproximadamente 3-5 minutos, dependiendo de su tamaño. No cocines demasiado los camarones o se pondrán duros.
+6. Prueba la sopa y ajusta la sazón si es necesario.
+7. Sirve caliente, decorada con perejil fresco picado si lo deseas.
