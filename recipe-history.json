@@ -1043,6 +1043,15 @@
       "meal_type": "dinner",
       "protein": "vegetarian",
       "published_at": "2026-11-29"
+    },
+    {
+      "slug": "speedy-shrimp-and-corn-chowder",
+      "name": "Speedy Shrimp and Corn Chowder",
+      "status": "published",
+      "cuisine": "American comfort food",
+      "meal_type": "lunch",
+      "protein": "shrimp",
+      "published_at": "2026-12-02"
     }
   ]
 }
