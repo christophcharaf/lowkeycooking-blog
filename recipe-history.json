@@ -1052,6 +1052,15 @@
       "meal_type": "lunch",
       "protein": "shrimp",
       "published_at": "2026-12-02"
+    },
+    {
+      "slug": "one-pan-vegetarian-coconut-lentil-curry-with-winter-squash",
+      "name": "One-Pan Vegetarian Coconut Lentil Curry with Winter Squash",
+      "status": "published",
+      "cuisine": "Indian-inspired",
+      "meal_type": "dinner",
+      "protein": "vegetarian",
+      "published_at": "2026-12-03"
     }
   ]
 }

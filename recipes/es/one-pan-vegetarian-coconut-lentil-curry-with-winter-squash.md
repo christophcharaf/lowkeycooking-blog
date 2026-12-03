@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Curry de Lentejas Vegano en una Sartén con Calabaza de Invierno
 description: Un curry cremoso y reconfortante de lentejas y calabaza, fácil de hacer en una sola sartén.
 image: https://images.unsplash.com/photo-1618449840665-9ed506d73a34?w=1200&q=80

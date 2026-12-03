@@ -1,5 +1,4 @@
 ---
-draft: true
 title: One-Pan Vegetarian Coconut Lentil Curry with Winter Squash
 description: A hearty, flavorful, and comforting vegetarian curry that's incredibly easy to make in one pot.
 image: https://images.unsplash.com/photo-1618449840665-9ed506d73a34?w=1200&q=80
