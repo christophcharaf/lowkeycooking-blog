@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Salteado Rápido de Cerdo y Manzana
 description: Un salteado reconfortante y rápido con cerdo tierno, manzanas dulces y un toque de especias.
 image: https://images.unsplash.com/photo-1681766841189-05779ec8ef4e?w=1200&q=80

@@ -1061,6 +1061,15 @@
       "meal_type": "dinner",
       "protein": "vegetarian",
       "published_at": "2026-12-03"
+    },
+    {
+      "slug": "quick-pork-and-apple-skillet-hash",
+      "name": "Quick Pork and Apple Skillet Hash",
+      "status": "published",
+      "cuisine": "American-inspired",
+      "meal_type": "breakfast",
+      "protein": "pork",
+      "published_at": "2026-12-04"
     }
   ]
 }

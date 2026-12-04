@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Quick Pork and Apple Skillet Hash
 description: Savory pork and sweet apples create a comforting, easy skillet hash perfect for any meal.
 image: https://images.unsplash.com/photo-1681766841189-05779ec8ef4e?w=1200&q=80
