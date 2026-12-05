@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Hearty Lentil Shepherd's Pie with Sweet Potato Topping
 description: A comforting, plant-based twist on a classic, packed with savory lentils and creamy sweet potato.
 image: https://images.unsplash.com/photo-1696935257293-9ec4f03074a1?w=1200&q=80
