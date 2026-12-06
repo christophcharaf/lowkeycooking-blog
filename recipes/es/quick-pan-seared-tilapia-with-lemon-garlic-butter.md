@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Tilapia a la Plancha Rápida con Mantequilla de Limón y Ajo
 description: Un plato principal de tilapia rápido, jugoso y lleno de sabor, perfecto para una cena entre semana.
 image: https://images.unsplash.com/photo-1585688964690-97f5853eb141?w=1200&q=80

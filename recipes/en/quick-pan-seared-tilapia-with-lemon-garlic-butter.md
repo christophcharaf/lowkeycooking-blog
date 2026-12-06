@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Quick Pan-Seared Tilapia with Lemon-Garlic Butter
 description: Flaky, tender tilapia fillets bathed in a bright, savory lemon-garlic butter sauce.
 image: https://images.unsplash.com/photo-1585688964690-97f5853eb141?w=1200&q=80
