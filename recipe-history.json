@@ -1079,6 +1079,15 @@
       "meal_type": "dinner",
       "protein": "vegetarian",
       "published_at": "2026-12-05"
+    },
+    {
+      "slug": "pan-seared-tilapia-lemon-garlic-butter",
+      "name": "Quick Pan-Seared Tilapia with Lemon-Garlic Butter",
+      "status": "published",
+      "cuisine": "American-inspired",
+      "meal_type": "dinner",
+      "protein": "tilapia",
+      "published_at": "2026-12-06"
     }
   ]
 }
