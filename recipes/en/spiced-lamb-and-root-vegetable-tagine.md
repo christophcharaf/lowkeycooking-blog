@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Spiced Lamb and Root Vegetable Tagine
 description: Tender lamb and hearty root vegetables simmered in aromatic spices for a comforting Moroccan stew.
 image: https://images.unsplash.com/photo-1541518763669-27fef04b14ea?w=1200&q=80

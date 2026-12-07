@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Tagine de Cordero Especiado con Verduras de Raíz
 description: Un reconfortante tagine marroquí con cordero tierno y verduras dulces, perfecto para una noche fría.
 image: https://images.unsplash.com/photo-1541518763669-27fef04b14ea?w=1200&q=80
