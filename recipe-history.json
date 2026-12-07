@@ -1088,6 +1088,15 @@
       "meal_type": "dinner",
       "protein": "tilapia",
       "published_at": "2026-12-06"
+    },
+    {
+      "slug": "spiced-lamb-and-root-vegetable-tagine",
+      "name": "Spiced Lamb and Root Vegetable Tagine",
+      "status": "published",
+      "cuisine": "African-inspired",
+      "meal_type": "dinner",
+      "protein": "lamb",
+      "published_at": "2026-12-07"
     }
   ]
 }
