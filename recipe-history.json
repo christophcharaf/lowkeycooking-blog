@@ -1097,6 +1097,15 @@
       "meal_type": "dinner",
       "protein": "lamb",
       "published_at": "2026-12-07"
+    },
+    {
+      "slug": "sheet-pan-lemon-herb-chicken-root-vegetables",
+      "name": "Sheet Pan Lemon Herb Chicken with Root Vegetables",
+      "status": "published",
+      "cuisine": "American-inspired",
+      "meal_type": "dinner",
+      "protein": "chicken",
+      "published_at": "2026-12-08"
     }
   ]
 }
