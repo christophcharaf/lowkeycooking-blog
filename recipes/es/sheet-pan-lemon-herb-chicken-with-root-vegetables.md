@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Pollo al Limón y Hierbas en Bandeja con Verduras de Raíz
 description: Una cena fácil y sabrosa en una sola bandeja, llena de pollo jugoso y verduras tiernas.
 image: https://images.unsplash.com/photo-1585688964690-97f5853eb141?w=1200&q=80

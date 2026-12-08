@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Sheet Pan Lemon Herb Chicken with Root Vegetables
 description: Effortless one-pan meal bursting with bright lemon and savory herbs, perfect for busy weeknights.
 image: https://images.unsplash.com/photo-1585688964690-97f5853eb141?w=1200&q=80
