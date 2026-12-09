@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Quick Spiced Pear Crumble
 description: Warm, spiced pears topped with a buttery, crunchy oat crumble.
 image: https://images.unsplash.com/photo-1602513916646-60a091ea794e?w=1200&q=80

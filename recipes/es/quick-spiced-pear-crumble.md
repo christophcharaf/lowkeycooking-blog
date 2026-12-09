@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Crumble Rápido de Pera Especiada
 description: Un postre reconfortante y fácil de pera con un crujiente de canela perfecto.
 image: https://images.unsplash.com/photo-1602513916646-60a091ea794e?w=1200&q=80
