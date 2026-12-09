@@ -1106,6 +1106,15 @@
       "meal_type": "dinner",
       "protein": "chicken",
       "published_at": "2026-12-08"
+    },
+    {
+      "slug": "quick-spiced-pear-crumble",
+      "name": "Quick Spiced Pear Crumble",
+      "status": "published",
+      "cuisine": "American-inspired",
+      "meal_type": "dessert",
+      "protein": "vegetarian",
+      "published_at": "2026-12-09"
     }
   ]
 }
