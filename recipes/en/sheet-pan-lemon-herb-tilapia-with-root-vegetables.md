@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Sheet Pan Lemon Herb Tilapia with Root Vegetables
 description: A simple, flavorful weeknight dinner featuring flaky tilapia and tender root vegetables, all cooked on one pan.
 image: https://images.unsplash.com/photo-1585688964690-97f5853eb141?w=1200&q=80

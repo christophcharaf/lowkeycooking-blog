@@ -1115,6 +1115,15 @@
       "meal_type": "dessert",
       "protein": "vegetarian",
       "published_at": "2026-12-09"
+    },
+    {
+      "slug": "sheet-pan-lemon-herb-tilapia-root-vegetables",
+      "name": "Sheet Pan Lemon Herb Tilapia with Root Vegetables",
+      "status": "published",
+      "cuisine": "Mediterranean-inspired",
+      "meal_type": "dinner",
+      "protein": "tilapia",
+      "published_at": "2026-12-10"
     }
   ]
 }
