@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Tagine Marroquí de Pollo y Garbanzos en una Sola Sartén
 description: Un sabroso tagine marroquí con pollo tierno, garbanzos y especias aromáticas, todo cocinado en una sola sartén.
 image: https://images.unsplash.com/photo-1652528971155-ec2977a43b2e?w=1200&q=80

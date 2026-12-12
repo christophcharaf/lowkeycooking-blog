@@ -1,5 +1,4 @@
 ---
-draft: true
 title: One-Pan Moroccan Chicken and Chickpea Tagine
 description: Tender chicken and hearty chickpeas simmered in a fragrant, spiced tomato broth.
 image: https://images.unsplash.com/photo-1652528971155-ec2977a43b2e?w=1200&q=80
