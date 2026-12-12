@@ -1124,6 +1124,15 @@
       "meal_type": "dinner",
       "protein": "tilapia",
       "published_at": "2026-12-10"
+    },
+    {
+      "slug": "one-pan-moroccan-chicken-and-chickpea-tagine",
+      "name": "One-Pan Moroccan Chicken and Chickpea Tagine",
+      "status": "published",
+      "cuisine": "African-inspired",
+      "meal_type": "dinner",
+      "protein": "chicken",
+      "published_at": "2026-12-12"
     }
   ]
 }
