@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Hash de Cordero Especiado con Batata y Huevo Frito
 description: Un delicioso y reconfortante hash de cordero especiado con batata, coronado con un huevo frito perfecto.
 image: https://images.unsplash.com/photo-1596723419840-c7767821fc11?w=1200&q=80

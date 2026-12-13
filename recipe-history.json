@@ -1133,6 +1133,15 @@
       "meal_type": "dinner",
       "protein": "chicken",
       "published_at": "2026-12-12"
+    },
+    {
+      "slug": "spiced-lamb-sweet-potato-hash-with-fried-egg",
+      "name": "Spiced Lamb & Sweet Potato Hash with Fried Egg",
+      "status": "published",
+      "cuisine": "African-inspired",
+      "meal_type": "breakfast",
+      "protein": "lamb",
+      "published_at": "2026-12-13"
     }
   ]
 }

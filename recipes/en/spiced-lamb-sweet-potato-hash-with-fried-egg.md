@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Spiced Lamb & Sweet Potato Hash with Fried Egg
 description: A hearty and flavorful hash with tender lamb, sweet potatoes, and a perfectly fried egg on top.
 image: https://images.unsplash.com/photo-1596723419840-c7767821fc11?w=1200&q=80
