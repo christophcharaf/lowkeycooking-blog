@@ -1142,6 +1142,15 @@
       "meal_type": "breakfast",
       "protein": "lamb",
       "published_at": "2026-12-13"
+    },
+    {
+      "slug": "quick-korean-kimchi-shrimp-fried-rice",
+      "name": "Quick Korean Kimchi Shrimp Fried Rice",
+      "status": "published",
+      "cuisine": "Korean-inspired",
+      "meal_type": "lunch",
+      "protein": "shrimp",
+      "published_at": "2026-12-15"
     }
   ]
 }

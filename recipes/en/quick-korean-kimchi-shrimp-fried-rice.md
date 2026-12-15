@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Quick Korean Kimchi Shrimp Fried Rice
 description: Savory and spicy fried rice bursting with kimchi, tender shrimp, and fluffy rice.
 image: https://images.unsplash.com/photo-1609570324378-ec0c4c9b6ba8?w=1200&q=80

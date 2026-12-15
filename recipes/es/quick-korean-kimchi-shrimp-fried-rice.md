@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Arroz Frito Coreano Rápido de Camarones y Kimchi
 description: Un arroz frito coreano picante y sabroso, perfecto para una cena rápida y deliciosa entre semana.
 image: https://images.unsplash.com/photo-1609570324378-ec0c4c9b6ba8?w=1200&q=80
