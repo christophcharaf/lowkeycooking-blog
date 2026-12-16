@@ -1151,6 +1151,15 @@
       "meal_type": "lunch",
       "protein": "shrimp",
       "published_at": "2026-12-15"
+    },
+    {
+      "slug": "sheet-pan-harissa-chicken-and-roasted-root-vegetables",
+      "name": "Sheet Pan Harissa Chicken and Roasted Root Vegetables",
+      "status": "published",
+      "cuisine": "African-inspired",
+      "meal_type": "dinner",
+      "protein": "chicken",
+      "published_at": "2026-12-16"
     }
   ]
 }

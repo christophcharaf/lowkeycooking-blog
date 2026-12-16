@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Pollo con Vegetales de Raíz Asados y Harissa en Bandeja
 description: Pollo jugoso y vegetales dulces asados con un toque picante de harissa, todo en una sola bandeja.
 image: https://images.unsplash.com/photo-1523813301608-f54a198f6b5f?w=1200&q=80

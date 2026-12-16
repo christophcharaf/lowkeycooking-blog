@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Sheet Pan Harissa Chicken and Roasted Root Vegetables
 description: Spicy, smoky harissa chicken with tender, caramelized root vegetables, all cooked on one pan for easy cleanup.
 image: https://images.unsplash.com/photo-1523813301608-f54a198f6b5f?w=1200&q=80
