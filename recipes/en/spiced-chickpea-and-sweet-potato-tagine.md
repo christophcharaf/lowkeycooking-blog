@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Spiced Chickpea and Sweet Potato Tagine
 description: A hearty, fragrant, and warming vegan tagine bursting with spices and tender vegetables.
 image: https://images.unsplash.com/photo-1516714435131-44d6b64dc6a2?w=1200&q=80

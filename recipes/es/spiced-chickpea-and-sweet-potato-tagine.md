@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Tajín de Garbanzos y Batata Especiado
 description: Un reconfortante y aromático tajín vegetariano, perfecto para una cena fácil entre semana.
 image: https://images.unsplash.com/photo-1516714435131-44d6b64dc6a2?w=1200&q=80
