@@ -1160,6 +1160,15 @@
       "meal_type": "dinner",
       "protein": "chicken",
       "published_at": "2026-12-16"
+    },
+    {
+      "slug": "spiced-chickpea-and-sweet-potato-tagine",
+      "name": "Spiced Chickpea and Sweet Potato Tagine",
+      "status": "published",
+      "cuisine": "African-inspired",
+      "meal_type": "dinner",
+      "protein": "vegetarian",
+      "published_at": "2026-12-19"
     }
   ]
 }
