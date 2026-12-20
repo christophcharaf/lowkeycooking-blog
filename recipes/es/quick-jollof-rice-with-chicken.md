@@ -1,62 +1,63 @@
 ---
+draft: true
 title: Arroz Jollof Rápido con Pollo
-description: Un plato africano vibrante y lleno de sabor, perfecto para una comida rápida y deliciosa.
+description: Un plato africano vibrante y sabroso, perfecto para una comida rápida entre semana.
 image: https://images.unsplash.com/photo-1665332195309-9d75071138f0?w=1200&q=80
 category: dinner
 prep_time: 15 min
-cook_time: 35 min
+cook_time: 45 min
 servings: 4
 utensils:
-  - name: Sartén grande
-    url: https://www.amazon.com/s?k=large+skillet&tag=lowkeycooking-20
+  - name: Olla grande
+    url: https://www.amazon.com/s?k=large+pot&tag=lowkeycooking-20
   - name: Cuchillo de chef
     url: https://www.amazon.com/s?k=chef+knife&tag=lowkeycooking-20
   - name: Tabla de cortar
     url: https://www.amazon.com/s?k=cutting+board&tag=lowkeycooking-20
+  - name: Batidora de mano (opcional)
+    url: https://www.amazon.com/s?k=immersion+blender&tag=lowkeycooking-20
   - name: Cuchara de madera
     url: https://www.amazon.com/s?k=wooden+spoon&tag=lowkeycooking-20
-  - name: Medidores de cocina
-    url: https://www.amazon.com/s?k=measuring+cups+spoons&tag=lowkeycooking-20
 nutrition:
   calories: 550
-  protein: 35g
-  carbs: 45g
-  fat: 25g
+  protein: 30g
+  carbs: 60g
+  fat: 20g
   fiber: 5g
-  sugar: 7g
+  sugar: 8g
   sodium: 700mg
 ---
 
-Me encanta la versatilidad y el sabor profundo del arroz Jollof, pero a veces el proceso tradicional puede ser un poco largo. Por eso, he adaptado esta receta para que sea más rápida, sin sacrificar ni una pizca de ese delicioso sabor ahumado y especiado que tanto me gusta. Es perfecto para esas noches entre semana cuando quiero algo reconfortante y lleno de sabor sin pasar horas en la cocina.
+Me encanta la cocina africana, y este arroz Jollof es uno de mis favoritos. Es un plato lleno de sabor, color y aroma que me transporta directamente a África con cada bocado. Lo mejor es que, a pesar de su complejidad aparente, ¡puedo prepararlo en un tiempo sorprendentemente corto, perfecto para esas noches en las que busco una cena deliciosa pero rápida!
 
 ## Ingredientes
 
 - 2 cucharadas de aceite vegetal
-- 500g de pechugas de pollo, cortadas en trozos de 2.5 cm
-- 1 cebolla grande, picada finamente
+- 1 cebolla grande, picada
 - 2 dientes de ajo, picados
 - 1 trozo de jengibre fresco (aprox. 2 cm), rallado
-- 1 pimiento rojo grande, sin semillas y picado
+- 1 pimiento rojo, sin semillas y picado
+- 1/2 cucharadita de hojuelas de chile rojo (opcional)
 - 1 lata (400g) de tomates triturados
-- 1 cucharada de pasta de tomate
+- 2 cucharadas de pasta de tomate
 - 1 cucharada de curry en polvo
 - 1 cucharadita de tomillo seco
-- 1 cucharadita de pimentón ahumado
-- 1/2 cucharadita de chile en polvo (o al gusto)
-- 500ml de caldo de pollo
-- 300g de arroz de grano largo (como basmati o jazmín), enjuagado
-- Sal y pimienta negra recién molida al gusto
+- 1/2 cucharadita de pimienta negra molida
+- 1 cubo de caldo de pollo o vegetal
+- 2 tazas de arroz de grano largo
+- 3 tazas de caldo de pollo o agua
+- 500g de pechuga de pollo, cortada en cubos
+- Sal al gusto
 - Perejil fresco picado, para decorar (opcional)
 
 ## Instrucciones
 
-1. Calienta el aceite vegetal en una sartén grande a fuego medio-alto. Sazona los trozos de pollo con sal y pimienta, y dóralos por todos lados. Retira el pollo de la sartén y reserva.
-2. Añade la cebolla picada a la misma sartén y cocina hasta que esté tierna y translúcida, unos 5-7 minutos.
-3. Incorpora el ajo picado y el jengibre rallado, y cocina por 1 minuto más hasta que estén fragantes.
-4. Agrega el pimiento rojo picado y cocina por otros 3-4 minutos.
-5. Añade los tomates triturados, la pasta de tomate, el curry en polvo, el tomillo, el pimentón ahumado y el chile en polvo. Remueve bien y cocina por 2 minutos, hasta que la mezcla espese ligeramente.
-6. Vuelve a poner el pollo dorado en la sartén. Vierte el caldo de pollo y lleva a ebullición.
-7. Incorpora el arroz enjuagado, sazona con sal y pimienta al gusto. Remueve para asegurarte de que el arroz esté distribuido uniformemente.
-8. Reduce el fuego a bajo, tapa la sartén y cocina a fuego lento durante 20-25 minutos, o hasta que el arroz esté cocido y haya absorbido la mayor parte del líquido. Evita remover demasiado el arroz para que no se vuelva pastoso.
-9. Una vez cocido el arroz, retira la sartén del fuego y deja reposar tapado durante 5 minutos.
-10. Sirve el arroz Jollof caliente, decorado con perejil fresco picado si lo deseas.
+1. Calienta el aceite vegetal en una olla grande a fuego medio. Añade la cebolla picada y sofríe hasta que esté translúcida, unos 5 minutos.
+2. Agrega el ajo picado y el jengibre rallado. Cocina por 1 minuto más hasta que estén fragantes.
+3. Incorpora el pimiento rojo picado y las hojuelas de chile rojo (si las usas). Cocina por 3-4 minutos hasta que el pimiento comience a ablandarse.
+4. Añade los tomates triturados, la pasta de tomate, el curry en polvo, el tomillo, la pimienta negra y el cubo de caldo desmenuzado. Remueve bien. Si tienes batidora de mano, puedes triturar la salsa en este punto para una textura más suave.
+5. Agrega el arroz y el caldo de pollo (o agua). Lleva la mezcla a ebullición.
+6. Incorpora los cubos de pollo y sazona con sal al gusto. Remueve para distribuir uniformemente los ingredientes.
+7. Reduce el fuego a bajo, tapa la olla y cocina a fuego lento durante 20-25 minutos, o hasta que el arroz esté tierno y el líquido se haya absorbido. Evita remover el arroz durante la cocción para evitar que se ponga pastoso.
+8. Una vez cocido, deja reposar el arroz tapado durante 5 minutos.
+9. Revuelve el arroz Jollof suavemente con un tenedor. Sirve caliente, decorado con perejil fresco picado si lo deseas.
