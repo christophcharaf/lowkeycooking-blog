@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Potente Estofado de Lentejas y Verduras de Raíz
 description: Un reconfortante estofado vegano lleno de lentejas nutritivas y verduras de raíz, perfecto para días fríos.
 image: https://images.unsplash.com/photo-1648455320791-a667c8aab7e4?w=1200&q=80

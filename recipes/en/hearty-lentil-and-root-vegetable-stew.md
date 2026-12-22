@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Hearty Lentil and Root Vegetable Stew
 description: A comforting, nourishing stew packed with wholesome vegetables and protein-rich lentils.
 image: https://images.unsplash.com/photo-1648455320791-a667c8aab7e4?w=1200&q=80
