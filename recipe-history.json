@@ -1169,6 +1169,15 @@
       "meal_type": "dinner",
       "protein": "vegetarian",
       "published_at": "2026-12-19"
+    },
+    {
+      "slug": "hearty-lentil-and-root-vegetable-stew",
+      "name": "Hearty Lentil and Root Vegetable Stew",
+      "status": "published",
+      "cuisine": "Vegetarian",
+      "meal_type": "lunch",
+      "protein": "vegetarian",
+      "published_at": "2026-12-22"
     }
   ]
 }
