@@ -1178,6 +1178,15 @@
       "meal_type": "lunch",
       "protein": "vegetarian",
       "published_at": "2026-12-22"
+    },
+    {
+      "slug": "quick-chicken-and-black-bean-breakfast-skillet",
+      "name": "Quick Chicken and Black Bean Breakfast Skillet",
+      "status": "published",
+      "cuisine": "Mexican-inspired",
+      "meal_type": "breakfast",
+      "protein": "chicken",
+      "published_at": "2026-12-25"
     }
   ]
 }
