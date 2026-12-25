@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Sartén Rápida de Pollo y Frijoles Negros para Desayuno
 description: Una sartén nutritiva y sabrosa para empezar el día con energía.
 image: https://images.unsplash.com/photo-1518476381266-33596bddffc0?w=1200&q=80
