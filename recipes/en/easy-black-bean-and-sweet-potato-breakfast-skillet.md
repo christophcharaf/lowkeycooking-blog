@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Easy Black Bean and Sweet Potato Breakfast Skillet
 description: A hearty, flavorful skillet packed with sweet potatoes, black beans, and spices, perfect for a nourishing start.
 image: https://images.unsplash.com/photo-1596723419840-c7767821fc11?w=1200&q=80

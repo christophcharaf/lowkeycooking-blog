@@ -1187,6 +1187,15 @@
       "meal_type": "breakfast",
       "protein": "chicken",
       "published_at": "2026-12-25"
+    },
+    {
+      "slug": "easy-black-bean-and-sweet-potato-breakfast-skillet",
+      "name": "Easy Black Bean and Sweet Potato Breakfast Skillet",
+      "status": "published",
+      "cuisine": "Latin American",
+      "meal_type": "breakfast",
+      "protein": "vegetarian",
+      "published_at": "2026-12-27"
     }
   ]
 }

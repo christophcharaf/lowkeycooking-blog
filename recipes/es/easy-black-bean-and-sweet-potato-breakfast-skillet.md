@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Sartén Fácil de Frijoles Negros y Camote para el Desayuno
 description: Un desayuno nutritivo y reconfortante con frijoles negros, camote y especias, perfecto para empezar el día.
 image: https://images.unsplash.com/photo-1596723419840-c7767821fc11?w=1200&q=80
