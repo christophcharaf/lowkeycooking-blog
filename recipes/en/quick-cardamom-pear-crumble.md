@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Quick Cardamom Pear Crumble
 description: A comforting, fragrant pear crumble with warm cardamom spices, perfect for a cozy dessert.
 image: https://images.unsplash.com/photo-1602513916646-60a091ea794e?w=1200&q=80
