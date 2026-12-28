@@ -1196,6 +1196,15 @@
       "meal_type": "breakfast",
       "protein": "vegetarian",
       "published_at": "2026-12-27"
+    },
+    {
+      "slug": "quick-cardamom-pear-crumble",
+      "name": "Quick Cardamom Pear Crumble",
+      "status": "published",
+      "cuisine": "American-inspired",
+      "meal_type": "dessert",
+      "protein": "vegetarian",
+      "published_at": "2026-12-28"
     }
   ]
 }
