@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Hash Rápido de Cerdo y Manzana con Cebolla Caramelizada
 description: Un plato reconfortante y fácil, perfecto para un desayuno o cena de fin de semana.
 image: https://images.unsplash.com/photo-1594346662393-9debefd81d7c?w=1200&q=80

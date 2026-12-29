@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Quick Pork and Apple Hash with Caramelized Onions
 description: Savory pork and sweet apples mingle with deeply caramelized onions for a comforting and quick weeknight meal.
 image: https://images.unsplash.com/photo-1594346662393-9debefd81d7c?w=1200&q=80
