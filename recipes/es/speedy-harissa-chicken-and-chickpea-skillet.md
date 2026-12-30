@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Sartén Rápida de Pollo y Garbanzos con Harissa
 description: Una sartén picante y sabrosa de pollo y garbanzos, lista en menos de 30 minutos.
 image: https://images.unsplash.com/photo-1652528971155-ec2977a43b2e?w=1200&q=80

@@ -1214,6 +1214,15 @@
       "meal_type": "breakfast",
       "protein": "pork",
       "published_at": "2026-12-29"
+    },
+    {
+      "slug": "speedy-harissa-chicken-and-chickpea-skillet",
+      "name": "Speedy Harissa Chicken and Chickpea Skillet",
+      "status": "published",
+      "cuisine": "African-inspired",
+      "meal_type": "dinner",
+      "protein": "chicken",
+      "published_at": "2026-12-30"
     }
   ]
 }

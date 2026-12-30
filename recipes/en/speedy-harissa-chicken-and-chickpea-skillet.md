@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Speedy Harissa Chicken and Chickpea Skillet
 description: A quick, flavorful skillet meal with tender chicken, hearty chickpeas, and spicy harissa.
 image: https://images.unsplash.com/photo-1652528971155-ec2977a43b2e?w=1200&q=80
