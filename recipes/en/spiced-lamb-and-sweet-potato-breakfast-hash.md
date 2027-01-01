@@ -1,22 +1,22 @@
 ---
 draft: true
 title: Spiced Lamb and Sweet Potato Breakfast Hash
-description: A hearty and flavorful breakfast hash featuring tender lamb, sweet potatoes, and warm spices.
+description: Savory spiced lamb meets sweet potatoes for a hearty, flavorful breakfast hash.
 image: https://images.unsplash.com/photo-1601579112521-5d6badb0bf3c?w=1200&q=80
 category: breakfast
 prep_time: 20 mins
-cook_time: 35 mins
+cook_time: 30 mins
 servings: 4
 utensils:
-  - name: chef's knife
-    url: https://www.amazon.com/s?k=chef%27s+knife&tag=lowkeycooking-20
-  - name: cutting board
-    url: https://www.amazon.com/s?k=cutting+board&tag=lowkeycooking-20
-  - name: large skillet
+  - name: Large skillet
     url: https://www.amazon.com/s?k=large+skillet&tag=lowkeycooking-20
-  - name: measuring spoons
+  - name: Chef's knife
+    url: https://www.amazon.com/s?k=chef%27s+knife&tag=lowkeycooking-20
+  - name: Cutting board
+    url: https://www.amazon.com/s?k=cutting+board&tag=lowkeycooking-20
+  - name: Measuring spoons
     url: https://www.amazon.com/s?k=measuring+spoons&tag=lowkeycooking-20
-  - name: spatula
+  - name: Spatula
     url: https://www.amazon.com/s?k=spatula&tag=lowkeycooking-20
 nutrition:
   calories: 450
@@ -28,28 +28,28 @@ nutrition:
   sodium: 550mg
 ---
 
-I love a breakfast that feels both comforting and exciting, and this Spiced Lamb and Sweet Potato Breakfast Hash truly delivers. It’s my go-to when I want something substantial that doesn't feel heavy, perfect for a weekend brunch or even a special weeknight meal. Don't let the lamb intimidate you; it cooks up beautifully and pairs wonderfully with the sweetness of the potatoes and the warmth of the spices, making it surprisingly simple to pull together.
+I love a breakfast that feels both comforting and exciting, and this Spiced Lamb and Sweet Potato Breakfast Hash truly delivers. The warm spices and rich lamb are balanced beautifully by the natural sweetness of the sweet potatoes, making it a satisfying start to any day. Don't worry if you're new to cooking; this recipe is quite forgiving and the steps are straightforward, so you can whip up a delicious and impressive breakfast with confidence.
 
 ## Ingredients
 
-- 1 tbsp olive oil
 - 1 lb ground lamb
-- 1 medium sweet potato, peeled and diced into 1/2-inch cubes
-- 1 small red onion, finely chopped
+- 2 medium sweet potatoes, peeled and diced (about 3 cups)
+- 1 medium yellow onion, diced
 - 2 cloves garlic, minced
 - 1 tsp ground cumin
-- 1/2 tsp ground cinnamon
-- 1/4 tsp cayenne pepper (optional)
+- 1 tsp smoked paprika
+- ½ tsp ground cinnamon
+- ¼ tsp cayenne pepper (optional)
+- 2 tbsp olive oil
 - Salt and freshly ground black pepper to taste
 - 4 large eggs
-- Fresh cilantro or parsley, chopped, for garnish
+- Fresh cilantro or parsley, chopped, for garnish (optional)
 
 ## Instructions
 
-1. Heat the olive oil in a large skillet over medium-high heat. Add the ground lamb and cook, breaking it up with a spoon, until browned. Drain off excess fat.
-2. Add the diced sweet potato and chopped red onion to the skillet. Cook, stirring occasionally, for about 10-12 minutes, or until the sweet potatoes are tender and slightly caramelized.
-3. Stir in the minced garlic, cumin, cinnamon, and cayenne pepper (if using). Cook for another minute until fragrant.
-4. Season the hash generously with salt and black pepper.
-5. Create four wells in the hash using the back of a spoon. Crack one egg into each well.
-6. Cover the skillet and reduce the heat to medium-low. Cook for 5-8 minutes, or until the egg whites are set but the yolks are still runny.
-7. Garnish with fresh cilantro or parsley before serving.
+1. Heat 1 tablespoon of olive oil in a large skillet over medium-high heat. Add the diced sweet potatoes and cook, stirring occasionally, until tender and slightly browned, about 10-12 minutes. Remove sweet potatoes from the skillet and set aside.
+2. Add the remaining 1 tablespoon of olive oil to the same skillet. Add the ground lamb and cook, breaking it up with a spoon, until browned. Drain off any excess fat.
+3. Add the diced onion to the skillet with the lamb and cook until softened, about 5 minutes. Stir in the minced garlic, cumin, smoked paprika, cinnamon, and cayenne pepper (if using). Cook for 1 minute more until fragrant.
+4. Return the cooked sweet potatoes to the skillet. Season with salt and black pepper to taste. Stir everything together and cook for another 2-3 minutes to allow the flavors to meld.
+5. Make four wells in the hash mixture. Crack an egg into each well. Cover the skillet and cook for 4-6 minutes, or until the egg whites are set and the yolks are cooked to your desired doneness.
+6. Garnish with fresh cilantro or parsley, if desired. Serve immediately.
