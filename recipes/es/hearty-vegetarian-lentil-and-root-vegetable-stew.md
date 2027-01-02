@@ -1,5 +1,4 @@
 ---
-draft: true
 title: Estofado Robusto de Lentejas y Verduras de Raíz Vegetarianas
 description: Un estofado reconfortante y nutritivo, perfecto para los días fríos, lleno de lentejas y verduras sabrosas.
 image: https://images.unsplash.com/photo-1648455320791-a667c8aab7e4?w=1200&q=80

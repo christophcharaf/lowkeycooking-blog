@@ -1223,6 +1223,15 @@
       "meal_type": "dinner",
       "protein": "chicken",
       "published_at": "2026-12-30"
+    },
+    {
+      "slug": "hearty-vegetarian-lentil-and-root-vegetable-stew",
+      "name": "Hearty Vegetarian Lentil and Root Vegetable Stew",
+      "status": "published",
+      "cuisine": "Vegetarian",
+      "meal_type": "dinner",
+      "protein": "vegetarian",
+      "published_at": "2027-01-02"
     }
   ]
 }
